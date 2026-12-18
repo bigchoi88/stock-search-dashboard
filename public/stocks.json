@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 12:34 KST",
+ "generated_at": "2026-12-18 11:46 KST",
  "demo": false,
  "stocks": [
   {
@@ -8,9 +8,9 @@
    "name": "IREN LIMITED",
    "close": 12.29,
    "chg_pct": 3.8,
-   "events": 2,
+   "events": 4,
    "date": "2026-12-16",
-   "warn": 1
+   "warn": 3
   },
   {
    "ticker": "ABSI",
@@ -18,9 +18,9 @@
    "name": "Absci Corporation",
    "close": 7.87,
    "chg_pct": 14.72,
-   "events": 2,
+   "events": 3,
    "date": "2026-12-16",
-   "warn": 1
+   "warn": 3
   },
   {
    "ticker": "QNT",
@@ -28,9 +28,9 @@
    "name": "Quantinuum Inc.",
    "close": 54.01,
    "chg_pct": -0.72,
-   "events": 1,
+   "events": 2,
    "date": "2026-12-16",
-   "warn": 1
+   "warn": 3
   }
  ]
 }
